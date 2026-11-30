@@ -11,6 +11,10 @@ struct PreferencesView: View {
     @AppStorage("campusvote.preferences.textSize") private var textSize = "normal"
     @AppStorage("campusvote.preferences.language") private var language = "es"
 
+    @State private var secretTapCount = 0
+    @State private var lastSecretTapDate: Date?
+    @State private var isArcadeUnlocked = false
+
     private var institutionName: String {
         InstitutionAppearance.name ?? fairsStore.organizationName ?? L10n.tr("Institución", locale: locale)
     }
@@ -45,6 +49,41 @@ struct PreferencesView: View {
         .navigationBarBackButtonHidden(true)
         .onAppear { tabBar.isHidden = true }
         .onDisappear { tabBar.isHidden = false }
+        .fullScreenCover(isPresented: $isArcadeUnlocked) {
+            ZStack(alignment: .topTrailing) {
+                ArcadeGameCoverView(onDismiss: { isArcadeUnlocked = false })
+                    .ignoresSafeArea()
+
+                Button {
+                    isArcadeUnlocked = false
+                } label: {
+                    Image(systemName: "xmark")
+                        .font(.system(size: 14, weight: .bold))
+                        .foregroundStyle(.white)
+                        .frame(width: 34, height: 34)
+                        .background(Circle().fill(Color.black.opacity(0.65)))
+                        .overlay(Circle().stroke(Color.white.opacity(0.25), lineWidth: 1))
+                }
+                .padding(.top, 12)
+                .padding(.trailing, 18)
+            }
+        }
+    }
+
+    private func registerSecretTap() {
+        let now = Date()
+        if let last = lastSecretTapDate, now.timeIntervalSince(last) > 1.2 {
+            secretTapCount = 0
+        }
+        lastSecretTapDate = now
+        secretTapCount += 1
+
+        if secretTapCount >= 3 {
+            secretTapCount = 0
+            lastSecretTapDate = nil
+            UIImpactFeedbackGenerator(style: .medium).impactOccurred()
+            isArcadeUnlocked = true
+        }
     }
 
     private var header: some View {
@@ -110,6 +149,12 @@ struct PreferencesView: View {
         .padding(16)
         .frame(maxWidth: .infinity, alignment: .leading)
         .background(cardBackground)
+        .contentShape(Rectangle())
+        .simultaneousGesture(
+            TapGesture().onEnded {
+                registerSecretTap()
+            }
+        )
     }
 
     private var darkModeCard: some View {

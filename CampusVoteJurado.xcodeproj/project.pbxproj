@@ -7,6 +7,70 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		973FCBCFCC4E40A28559DC3C /* ArcadeGameCoverView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC98FAE02BCE4439ACBF835C /* ArcadeGameCoverView.swift */; };
+		79054CFC545A48C79B385445 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07346BE294174294903F4CB4 /* SettingsView.swift */; };
+		493BA4DF90DA4E6089CC83EE /* ActionButtonNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = CAAD1E0D27BA4B5F871D432B /* ActionButtonNode.swift */; };
+		1AB02F012A584C3AA63555E8 /* InteractiveControl.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCC1CA0BFC844B23B2E2C69B /* InteractiveControl.swift */; };
+		14A9E93C101842EDBA9142C0 /* MenuTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = C43048AD2C8349B7A32FF6E6 /* MenuTheme.swift */; };
+		0CC8B9EC34FB44F59E83026A /* SFSymbolRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A69AF9AD9F148BA838B618E /* SFSymbolRenderer.swift */; };
+		790B1963769E44A48280E4F6 /* SettingsToggleRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7032EFC808AE4605A4EC4BB4 /* SettingsToggleRowView.swift */; };
+		B0F01EB1C70C412580A70EB9 /* EndlessScene+CombatFX.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5DD383BE4244ED9BB9EF442 /* EndlessScene+CombatFX.swift */; };
+		1D62800DEEDF49AA9AEA6853 /* EndlessScene+Drops.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D0029EDCD024B7C82E9C369 /* EndlessScene+Drops.swift */; };
+		D400A64872B6496985BE12B6 /* EndlessScene+Gameplay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 074517E68F03442FA8FE09FB /* EndlessScene+Gameplay.swift */; };
+		E1A5DDCE391641B7B74F3F1C /* EndlessScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = F008AC6A7B2F4F32B85B0148 /* EndlessScene.swift */; };
+		C36DFE29639E430CB88E89AD /* GameOverScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 584F1048A73E44C3820F8303 /* GameOverScene.swift */; };
+		D1C70776AC2F4BCE9612CBB1 /* HUDScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73DF76F84FC04FB28E8413FB /* HUDScene.swift */; };
+		7F244C22EB504874BFA6781B /* LevelScene+CombatFX.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4031FAF8BE1746ED9B11F59F /* LevelScene+CombatFX.swift */; };
+		25900C4AE895417AA48AF8BF /* LevelScene+Gameplay.swift in Sources */ = {isa = PBXBuildFile; fileRef = D43790DC170D4C34BBDF174F /* LevelScene+Gameplay.swift */; };
+		D4E73598EC1341758BF34967 /* LevelScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 025030FE7B5E4C51B5D9925B /* LevelScene.swift */; };
+		C97A836C834143EEA637433A /* MainMenuScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4C8AC38C2C142608D76FBF6 /* MainMenuScene.swift */; };
+		E217208D19DC4C7781BEF45E /* UpgradesScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D109A4ECA00472BAE141571 /* UpgradesScene.swift */; };
+		2BAACBB9B1EC4130ABD436E2 /* GameOverActionsNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7141AC04A6864EE3AB821164 /* GameOverActionsNode.swift */; };
+		EEACD341FFAF4E88A669F3B2 /* GameOverComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4CCBFCEB97A4232960AD45A /* GameOverComponents.swift */; };
+		B4945A4C30BD4F749227DBDD /* UpgradeCardNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE01AC697A64442EB596CF8A /* UpgradeCardNode.swift */; };
+		61BBEEBC422847929938983F /* DailyChallengeCardNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4717585CACFF4959993B0765 /* DailyChallengeCardNode.swift */; };
+		DE1750A42D9842F0AB8D2148 /* LevelCardNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6B26BC7D2004DF8AF674ADD /* LevelCardNode.swift */; };
+		0EB092BC60B64F74943974E0 /* MenuActionPanelNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DE9F264481F467EB36E649D /* MenuActionPanelNode.swift */; };
+		97BD4F208CE14DB4BF6A7B7F /* MenuBackgroundNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9AEB83B1F01B4B79B0B8A67A /* MenuBackgroundNode.swift */; };
+		A026A60869BD4733ADF754EB /* MenuStatsBarNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68D2A8F6E9B24C35951C4B71 /* MenuStatsBarNode.swift */; };
+		07BE0D9794294F55871C1BA7 /* GameDirector+SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBE04B57FE5D4A4DAF2E54EE /* GameDirector+SceneDelegate.swift */; };
+		587ACCA0D1A546C8A15D3E3F /* GameDirector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B31D7D7740F431BB21044E8 /* GameDirector.swift */; };
+		F6D01AE3FC5F4591AFDDA856 /* GameStateMachine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91D8C89332CC4FA7B4E87082 /* GameStateMachine.swift */; };
+		1E2A035865AC48218CB86E10 /* GameTime.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD1A2C9821D042749D75D4A2 /* GameTime.swift */; };
+		04242092995B4021968BA279 /* SceneManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98B4EEA3A2344C708BED20F5 /* SceneManager.swift */; };
+		9697536C9B2A49AEB6AC9987 /* ServiceLocator.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE75A3DF0C9540A1AD11FD74 /* ServiceLocator.swift */; };
+		BF279A1B0B40493A96188603 /* WaveLevelBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75382E06229E494696195D98 /* WaveLevelBuilder.swift */; };
+		376C4F981A434672B9A5DCC2 /* GameViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBED2AD94D1F4FCEBC607698 /* GameViewController.swift */; };
+		6B4CD0647C9F47ACAFDA33BA /* SKNode+Entity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47A4FB9BD0D24F7BAC1B8F50 /* SKNode+Entity.swift */; };
+		1E52B56426D746A8A0B76F68 /* AISystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20FAEB66862B448B802D5858 /* AISystem.swift */; };
+		5D0CA198EE884BC78DFAA641 /* CollisionResolver.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3666B7BAA10B42818E6D9C4F /* CollisionResolver.swift */; };
+		FDB4E82D6E1F43FFBFD53A7E /* FormationCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F2B07A7A3D144C886FCD114 /* FormationCalculator.swift */; };
+		1B81323BE2C843D0947B8B6E /* MovementSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B7D97F8D238488D9A6F215F /* MovementSystem.swift */; };
+		D8CCEC5BEB2C44868A1BE50D /* PlayerTrailSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96C6E3D82B33431C9DB06FF3 /* PlayerTrailSystem.swift */; };
+		C4FEA85AAAD8459384A82B2F /* SpawnSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9835EBE36EDA479EA61D94E8 /* SpawnSystem.swift */; };
+		E3FD81EDB8784F04A8CD1203 /* UpdatableSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5ED5F9DD5A9A4A37AD5D1D10 /* UpdatableSystem.swift */; };
+		78BCBA1B6A69436E9970A4EF /* Balance.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4429737213F4FD5B82E6DFE /* Balance.swift */; };
+		516A29BA417245C6A6B3BC4A /* DailyChallenge.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3A98EB71A0048E182B205E5 /* DailyChallenge.swift */; };
+		EF8BADB5EBF24A98A4D83B6B /* LevelData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76A33B0872C34C4ABC4D058E /* LevelData.swift */; };
+		36A7333D2E7D4FED97E0EEC9 /* LevelLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2FFAB425DFA41C8A15EB5DB /* LevelLoader.swift */; };
+		F2E9EABB49AB46B7BA034B1F /* LevelMission.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD2C180B721F4A59967FE2E2 /* LevelMission.swift */; };
+		FCE3D99A9A61411BA0717302 /* PhysicsCategory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3864E56A530349C4A4377B7E /* PhysicsCategory.swift */; };
+		430257CAEBBD4828973DF132 /* PlayerUpgrades.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1DFDC002B8EE4E55AEBB17B8 /* PlayerUpgrades.swift */; };
+		B69CE0199AA24D5BB0D7A011 /* SKPhysicsBody.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5E70E55C87F42F2917A7820 /* SKPhysicsBody.swift */; };
+		9163CCA978C8430C9ED2E121 /* AudioService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1588277AB1404245A4A56B40 /* AudioService.swift */; };
+		6D98937E369C44AB803F1174 /* HapticsService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0093FD36C742498E84633820 /* HapticsService.swift */; };
+		9F5F92BB883145F7BC592DC3 /* SaveManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = E15561558B2A43408CBC722F /* SaveManager.swift */; };
+		FE42F3F87EA5493D9AD0B1C7 /* BossEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F1782DD1132492398D2C434 /* BossEntity.swift */; };
+		A6006BCC83B24364A01F503C /* CoinEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6140E2764570492BAE8CCC42 /* CoinEntity.swift */; };
+		11F212DC839F4CDEADCA56B0 /* EnemyEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E26D85F454B4FF3896412FC /* EnemyEntity.swift */; };
+		F4054C28F8704E68AE72D88B /* EnemyProjectileEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BA773C3854A43DCB3AA2EF8 /* EnemyProjectileEntity.swift */; };
+		831B15B4692C45378FE5EF5E /* PlayerEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = E204588ED02640339270DE7F /* PlayerEntity.swift */; };
+		04FFC335C23C49BCAF79E13C /* PowerUpEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6485325B5C245A7A589E9C3 /* PowerUpEntity.swift */; };
+		84B9F7B204524E06B2719BFD /* ProjectileEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = F40A8FED3F16469AAB251593 /* ProjectileEntity.swift */; };
+		187CF6AB8ABC447D8711BBAC /* HealthComponent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89F8AE60B4A049B0AF8D3B10 /* HealthComponent.swift */; };
+		787C62881A164626B190A306 /* HitboxComponent.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAC6EB1BD7D542B38FEC0CC9 /* HitboxComponent.swift */; };
+		E46E7079C6D34F8BA6C9D27F /* MovementComponent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A1804C7677B42DC8213CECE /* MovementComponent.swift */; };
+		4DB0C99EA38444D1A7AF6E2D /* SpriteComponent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00A9A7F76955425398FB99A1 /* SpriteComponent.swift */; };
 		86C7889DBCD64C87BC75475F /* ProjectsStore+Reviews.swift in Sources */ = {isa = PBXBuildFile; fileRef = E64DC71F1E8B45E5A9077F45 /* ProjectsStore+Reviews.swift */; };
 		9AB31A953E5842ADBE95930C /* ReviewProject.swift in Sources */ = {isa = PBXBuildFile; fileRef = CFD569712EB24FBF878523FF /* ReviewProject.swift */; };
 		994F5F128A414E47B083F0BE /* ReviewAccess.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7181133CE1F34CE58E3710BF /* ReviewAccess.swift */; };
@@ -110,6 +174,70 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		CC98FAE02BCE4439ACBF835C /* ArcadeGameCoverView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/CampusVoteJurado/ArcadeGameCoverView.swift"; sourceTree = "<group>"; };
+		07346BE294174294903F4CB4 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/UI/SettingsView.swift"; sourceTree = "<group>"; };
+		CAAD1E0D27BA4B5F871D432B /* ActionButtonNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/UI/Components/ActionButtonNode.swift"; sourceTree = "<group>"; };
+		CCC1CA0BFC844B23B2E2C69B /* InteractiveControl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/UI/Components/InteractiveControl.swift"; sourceTree = "<group>"; };
+		C43048AD2C8349B7A32FF6E6 /* MenuTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/UI/Components/MenuTheme.swift"; sourceTree = "<group>"; };
+		0A69AF9AD9F148BA838B618E /* SFSymbolRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/UI/Components/SFSymbolRenderer.swift"; sourceTree = "<group>"; };
+		7032EFC808AE4605A4EC4BB4 /* SettingsToggleRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/UI/Components/SettingsToggleRowView.swift"; sourceTree = "<group>"; };
+		E5DD383BE4244ED9BB9EF442 /* EndlessScene+CombatFX.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Scenes/EndlessScene+CombatFX.swift"; sourceTree = "<group>"; };
+		0D0029EDCD024B7C82E9C369 /* EndlessScene+Drops.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Scenes/EndlessScene+Drops.swift"; sourceTree = "<group>"; };
+		074517E68F03442FA8FE09FB /* EndlessScene+Gameplay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Scenes/EndlessScene+Gameplay.swift"; sourceTree = "<group>"; };
+		F008AC6A7B2F4F32B85B0148 /* EndlessScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Scenes/EndlessScene.swift"; sourceTree = "<group>"; };
+		584F1048A73E44C3820F8303 /* GameOverScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Scenes/GameOverScene.swift"; sourceTree = "<group>"; };
+		73DF76F84FC04FB28E8413FB /* HUDScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Scenes/HUDScene.swift"; sourceTree = "<group>"; };
+		4031FAF8BE1746ED9B11F59F /* LevelScene+CombatFX.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Scenes/LevelScene+CombatFX.swift"; sourceTree = "<group>"; };
+		D43790DC170D4C34BBDF174F /* LevelScene+Gameplay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Scenes/LevelScene+Gameplay.swift"; sourceTree = "<group>"; };
+		025030FE7B5E4C51B5D9925B /* LevelScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Scenes/LevelScene.swift"; sourceTree = "<group>"; };
+		D4C8AC38C2C142608D76FBF6 /* MainMenuScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Scenes/MainMenuScene.swift"; sourceTree = "<group>"; };
+		5D109A4ECA00472BAE141571 /* UpgradesScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Scenes/UpgradesScene.swift"; sourceTree = "<group>"; };
+		7141AC04A6864EE3AB821164 /* GameOverActionsNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Scenes/GameOver/GameOverActionsNode.swift"; sourceTree = "<group>"; };
+		A4CCBFCEB97A4232960AD45A /* GameOverComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Scenes/GameOver/GameOverComponents.swift"; sourceTree = "<group>"; };
+		CE01AC697A64442EB596CF8A /* UpgradeCardNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Scenes/Upgrades/UpgradeCardNode.swift"; sourceTree = "<group>"; };
+		4717585CACFF4959993B0765 /* DailyChallengeCardNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Scenes/MainMenu/DailyChallengeCardNode.swift"; sourceTree = "<group>"; };
+		B6B26BC7D2004DF8AF674ADD /* LevelCardNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Scenes/MainMenu/LevelCardNode.swift"; sourceTree = "<group>"; };
+		7DE9F264481F467EB36E649D /* MenuActionPanelNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Scenes/MainMenu/MenuActionPanelNode.swift"; sourceTree = "<group>"; };
+		9AEB83B1F01B4B79B0B8A67A /* MenuBackgroundNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Scenes/MainMenu/MenuBackgroundNode.swift"; sourceTree = "<group>"; };
+		68D2A8F6E9B24C35951C4B71 /* MenuStatsBarNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Scenes/MainMenu/MenuStatsBarNode.swift"; sourceTree = "<group>"; };
+		DBE04B57FE5D4A4DAF2E54EE /* GameDirector+SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Core/GameDirector+SceneDelegate.swift"; sourceTree = "<group>"; };
+		5B31D7D7740F431BB21044E8 /* GameDirector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Core/GameDirector.swift"; sourceTree = "<group>"; };
+		91D8C89332CC4FA7B4E87082 /* GameStateMachine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Core/GameStateMachine.swift"; sourceTree = "<group>"; };
+		AD1A2C9821D042749D75D4A2 /* GameTime.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Core/GameTime.swift"; sourceTree = "<group>"; };
+		98B4EEA3A2344C708BED20F5 /* SceneManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Core/SceneManager.swift"; sourceTree = "<group>"; };
+		AE75A3DF0C9540A1AD11FD74 /* ServiceLocator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Core/ServiceLocator.swift"; sourceTree = "<group>"; };
+		75382E06229E494696195D98 /* WaveLevelBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Core/WaveLevelBuilder.swift"; sourceTree = "<group>"; };
+		FBED2AD94D1F4FCEBC607698 /* GameViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/App/GameViewController.swift"; sourceTree = "<group>"; };
+		47A4FB9BD0D24F7BAC1B8F50 /* SKNode+Entity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Extensions/SKNode+Entity.swift"; sourceTree = "<group>"; };
+		20FAEB66862B448B802D5858 /* AISystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Systems/AISystem.swift"; sourceTree = "<group>"; };
+		3666B7BAA10B42818E6D9C4F /* CollisionResolver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Systems/CollisionResolver.swift"; sourceTree = "<group>"; };
+		2F2B07A7A3D144C886FCD114 /* FormationCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Systems/FormationCalculator.swift"; sourceTree = "<group>"; };
+		2B7D97F8D238488D9A6F215F /* MovementSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Systems/MovementSystem.swift"; sourceTree = "<group>"; };
+		96C6E3D82B33431C9DB06FF3 /* PlayerTrailSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Systems/PlayerTrailSystem.swift"; sourceTree = "<group>"; };
+		9835EBE36EDA479EA61D94E8 /* SpawnSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Systems/SpawnSystem.swift"; sourceTree = "<group>"; };
+		5ED5F9DD5A9A4A37AD5D1D10 /* UpdatableSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Systems/UpdatableSystem.swift"; sourceTree = "<group>"; };
+		F4429737213F4FD5B82E6DFE /* Balance.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Data/Balance.swift"; sourceTree = "<group>"; };
+		E3A98EB71A0048E182B205E5 /* DailyChallenge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Data/DailyChallenge.swift"; sourceTree = "<group>"; };
+		76A33B0872C34C4ABC4D058E /* LevelData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Data/LevelData.swift"; sourceTree = "<group>"; };
+		D2FFAB425DFA41C8A15EB5DB /* LevelLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Data/LevelLoader.swift"; sourceTree = "<group>"; };
+		DD2C180B721F4A59967FE2E2 /* LevelMission.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Data/LevelMission.swift"; sourceTree = "<group>"; };
+		3864E56A530349C4A4377B7E /* PhysicsCategory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Data/PhysicsCategory.swift"; sourceTree = "<group>"; };
+		1DFDC002B8EE4E55AEBB17B8 /* PlayerUpgrades.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Data/PlayerUpgrades.swift"; sourceTree = "<group>"; };
+		E5E70E55C87F42F2917A7820 /* SKPhysicsBody.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Data/SKPhysicsBody.swift"; sourceTree = "<group>"; };
+		1588277AB1404245A4A56B40 /* AudioService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Services/AudioService.swift"; sourceTree = "<group>"; };
+		0093FD36C742498E84633820 /* HapticsService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Services/HapticsService.swift"; sourceTree = "<group>"; };
+		E15561558B2A43408CBC722F /* SaveManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Services/SaveManager.swift"; sourceTree = "<group>"; };
+		0F1782DD1132492398D2C434 /* BossEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Entities/BossEntity.swift"; sourceTree = "<group>"; };
+		6140E2764570492BAE8CCC42 /* CoinEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Entities/CoinEntity.swift"; sourceTree = "<group>"; };
+		4E26D85F454B4FF3896412FC /* EnemyEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Entities/EnemyEntity.swift"; sourceTree = "<group>"; };
+		6BA773C3854A43DCB3AA2EF8 /* EnemyProjectileEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Entities/EnemyProjectileEntity.swift"; sourceTree = "<group>"; };
+		E204588ED02640339270DE7F /* PlayerEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Entities/PlayerEntity.swift"; sourceTree = "<group>"; };
+		A6485325B5C245A7A589E9C3 /* PowerUpEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Entities/PowerUpEntity.swift"; sourceTree = "<group>"; };
+		F40A8FED3F16469AAB251593 /* ProjectileEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Entities/ProjectileEntity.swift"; sourceTree = "<group>"; };
+		89F8AE60B4A049B0AF8D3B10 /* HealthComponent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Entities/Components/HealthComponent.swift"; sourceTree = "<group>"; };
+		FAC6EB1BD7D542B38FEC0CC9 /* HitboxComponent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Entities/Components/HitboxComponent.swift"; sourceTree = "<group>"; };
+		9A1804C7677B42DC8213CECE /* MovementComponent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Entities/Components/MovementComponent.swift"; sourceTree = "<group>"; };
+		00A9A7F76955425398FB99A1 /* SpriteComponent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "/Users/alumnotecsup/campusvote-ios/ArcadeGame/Entities/Components/SpriteComponent.swift"; sourceTree = "<group>"; };
 		E64DC71F1E8B45E5A9077F45 /* ProjectsStore+Reviews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ProjectsStore+Reviews.swift"; sourceTree = "<group>"; };
 		CFD569712EB24FBF878523FF /* ReviewProject.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ReviewProject.swift"; sourceTree = "<group>"; };
 		7181133CE1F34CE58E3710BF /* ReviewAccess.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ReviewAccess.swift"; sourceTree = "<group>"; };
@@ -466,7 +594,71 @@
 		99E862101987D7FDE53BA810 /* App */ = {
 			isa = PBXGroup;
 			children = (
-				B3C7E341BC79AE0F68773769 /* CampusVoteJuradoApp.swift */,
+								CC98FAE02BCE4439ACBF835C /* ArcadeGameCoverView.swift */,
+				07346BE294174294903F4CB4 /* SettingsView.swift */,
+				CAAD1E0D27BA4B5F871D432B /* ActionButtonNode.swift */,
+				CCC1CA0BFC844B23B2E2C69B /* InteractiveControl.swift */,
+				C43048AD2C8349B7A32FF6E6 /* MenuTheme.swift */,
+				0A69AF9AD9F148BA838B618E /* SFSymbolRenderer.swift */,
+				7032EFC808AE4605A4EC4BB4 /* SettingsToggleRowView.swift */,
+				E5DD383BE4244ED9BB9EF442 /* EndlessScene+CombatFX.swift */,
+				0D0029EDCD024B7C82E9C369 /* EndlessScene+Drops.swift */,
+				074517E68F03442FA8FE09FB /* EndlessScene+Gameplay.swift */,
+				F008AC6A7B2F4F32B85B0148 /* EndlessScene.swift */,
+				584F1048A73E44C3820F8303 /* GameOverScene.swift */,
+				73DF76F84FC04FB28E8413FB /* HUDScene.swift */,
+				4031FAF8BE1746ED9B11F59F /* LevelScene+CombatFX.swift */,
+				D43790DC170D4C34BBDF174F /* LevelScene+Gameplay.swift */,
+				025030FE7B5E4C51B5D9925B /* LevelScene.swift */,
+				D4C8AC38C2C142608D76FBF6 /* MainMenuScene.swift */,
+				5D109A4ECA00472BAE141571 /* UpgradesScene.swift */,
+				7141AC04A6864EE3AB821164 /* GameOverActionsNode.swift */,
+				A4CCBFCEB97A4232960AD45A /* GameOverComponents.swift */,
+				CE01AC697A64442EB596CF8A /* UpgradeCardNode.swift */,
+				4717585CACFF4959993B0765 /* DailyChallengeCardNode.swift */,
+				B6B26BC7D2004DF8AF674ADD /* LevelCardNode.swift */,
+				7DE9F264481F467EB36E649D /* MenuActionPanelNode.swift */,
+				9AEB83B1F01B4B79B0B8A67A /* MenuBackgroundNode.swift */,
+				68D2A8F6E9B24C35951C4B71 /* MenuStatsBarNode.swift */,
+				DBE04B57FE5D4A4DAF2E54EE /* GameDirector+SceneDelegate.swift */,
+				5B31D7D7740F431BB21044E8 /* GameDirector.swift */,
+				91D8C89332CC4FA7B4E87082 /* GameStateMachine.swift */,
+				AD1A2C9821D042749D75D4A2 /* GameTime.swift */,
+				98B4EEA3A2344C708BED20F5 /* SceneManager.swift */,
+				AE75A3DF0C9540A1AD11FD74 /* ServiceLocator.swift */,
+				75382E06229E494696195D98 /* WaveLevelBuilder.swift */,
+				FBED2AD94D1F4FCEBC607698 /* GameViewController.swift */,
+				47A4FB9BD0D24F7BAC1B8F50 /* SKNode+Entity.swift */,
+				20FAEB66862B448B802D5858 /* AISystem.swift */,
+				3666B7BAA10B42818E6D9C4F /* CollisionResolver.swift */,
+				2F2B07A7A3D144C886FCD114 /* FormationCalculator.swift */,
+				2B7D97F8D238488D9A6F215F /* MovementSystem.swift */,
+				96C6E3D82B33431C9DB06FF3 /* PlayerTrailSystem.swift */,
+				9835EBE36EDA479EA61D94E8 /* SpawnSystem.swift */,
+				5ED5F9DD5A9A4A37AD5D1D10 /* UpdatableSystem.swift */,
+				F4429737213F4FD5B82E6DFE /* Balance.swift */,
+				E3A98EB71A0048E182B205E5 /* DailyChallenge.swift */,
+				76A33B0872C34C4ABC4D058E /* LevelData.swift */,
+				D2FFAB425DFA41C8A15EB5DB /* LevelLoader.swift */,
+				DD2C180B721F4A59967FE2E2 /* LevelMission.swift */,
+				3864E56A530349C4A4377B7E /* PhysicsCategory.swift */,
+				1DFDC002B8EE4E55AEBB17B8 /* PlayerUpgrades.swift */,
+				E5E70E55C87F42F2917A7820 /* SKPhysicsBody.swift */,
+				1588277AB1404245A4A56B40 /* AudioService.swift */,
+				0093FD36C742498E84633820 /* HapticsService.swift */,
+				E15561558B2A43408CBC722F /* SaveManager.swift */,
+				0F1782DD1132492398D2C434 /* BossEntity.swift */,
+				6140E2764570492BAE8CCC42 /* CoinEntity.swift */,
+				4E26D85F454B4FF3896412FC /* EnemyEntity.swift */,
+				6BA773C3854A43DCB3AA2EF8 /* EnemyProjectileEntity.swift */,
+				E204588ED02640339270DE7F /* PlayerEntity.swift */,
+				A6485325B5C245A7A589E9C3 /* PowerUpEntity.swift */,
+				F40A8FED3F16469AAB251593 /* ProjectileEntity.swift */,
+				89F8AE60B4A049B0AF8D3B10 /* HealthComponent.swift */,
+				FAC6EB1BD7D542B38FEC0CC9 /* HitboxComponent.swift */,
+				9A1804C7677B42DC8213CECE /* MovementComponent.swift */,
+				00A9A7F76955425398FB99A1 /* SpriteComponent.swift */,
+B3C7E341BC79AE0F68773769 /* CampusVoteJuradoApp.swift */,
 				CDBE4CF430589089007D3D01 /* MainTabView.swift */,
 				7BE3ED150D00CABC270ED543 /* RootView.swift */,
 				883CF80E30648433006B4994 /* TabBarVisibility.swift */,
@@ -658,7 +850,71 @@
 				C6D82F15B0E347A19D4B28F3 /* ProseTranslator.swift in Sources */,
 				32EB653B02A24A7A83AC8E85 /* InstitutionBrandState.swift in Sources */,
 				644277AE2F2F4093A2BBC333 /* Color+Hex.swift in Sources */,
-				3AC91A59EE028D529924037A /* CampusVoteJuradoApp.swift in Sources */,
+								973FCBCFCC4E40A28559DC3C /* ArcadeGameCoverView.swift in Sources */,
+				79054CFC545A48C79B385445 /* SettingsView.swift in Sources */,
+				493BA4DF90DA4E6089CC83EE /* ActionButtonNode.swift in Sources */,
+				1AB02F012A584C3AA63555E8 /* InteractiveControl.swift in Sources */,
+				14A9E93C101842EDBA9142C0 /* MenuTheme.swift in Sources */,
+				0CC8B9EC34FB44F59E83026A /* SFSymbolRenderer.swift in Sources */,
+				790B1963769E44A48280E4F6 /* SettingsToggleRowView.swift in Sources */,
+				B0F01EB1C70C412580A70EB9 /* EndlessScene+CombatFX.swift in Sources */,
+				1D62800DEEDF49AA9AEA6853 /* EndlessScene+Drops.swift in Sources */,
+				D400A64872B6496985BE12B6 /* EndlessScene+Gameplay.swift in Sources */,
+				E1A5DDCE391641B7B74F3F1C /* EndlessScene.swift in Sources */,
+				C36DFE29639E430CB88E89AD /* GameOverScene.swift in Sources */,
+				D1C70776AC2F4BCE9612CBB1 /* HUDScene.swift in Sources */,
+				7F244C22EB504874BFA6781B /* LevelScene+CombatFX.swift in Sources */,
+				25900C4AE895417AA48AF8BF /* LevelScene+Gameplay.swift in Sources */,
+				D4E73598EC1341758BF34967 /* LevelScene.swift in Sources */,
+				C97A836C834143EEA637433A /* MainMenuScene.swift in Sources */,
+				E217208D19DC4C7781BEF45E /* UpgradesScene.swift in Sources */,
+				2BAACBB9B1EC4130ABD436E2 /* GameOverActionsNode.swift in Sources */,
+				EEACD341FFAF4E88A669F3B2 /* GameOverComponents.swift in Sources */,
+				B4945A4C30BD4F749227DBDD /* UpgradeCardNode.swift in Sources */,
+				61BBEEBC422847929938983F /* DailyChallengeCardNode.swift in Sources */,
+				DE1750A42D9842F0AB8D2148 /* LevelCardNode.swift in Sources */,
+				0EB092BC60B64F74943974E0 /* MenuActionPanelNode.swift in Sources */,
+				97BD4F208CE14DB4BF6A7B7F /* MenuBackgroundNode.swift in Sources */,
+				A026A60869BD4733ADF754EB /* MenuStatsBarNode.swift in Sources */,
+				07BE0D9794294F55871C1BA7 /* GameDirector+SceneDelegate.swift in Sources */,
+				587ACCA0D1A546C8A15D3E3F /* GameDirector.swift in Sources */,
+				F6D01AE3FC5F4591AFDDA856 /* GameStateMachine.swift in Sources */,
+				1E2A035865AC48218CB86E10 /* GameTime.swift in Sources */,
+				04242092995B4021968BA279 /* SceneManager.swift in Sources */,
+				9697536C9B2A49AEB6AC9987 /* ServiceLocator.swift in Sources */,
+				BF279A1B0B40493A96188603 /* WaveLevelBuilder.swift in Sources */,
+				376C4F981A434672B9A5DCC2 /* GameViewController.swift in Sources */,
+				6B4CD0647C9F47ACAFDA33BA /* SKNode+Entity.swift in Sources */,
+				1E52B56426D746A8A0B76F68 /* AISystem.swift in Sources */,
+				5D0CA198EE884BC78DFAA641 /* CollisionResolver.swift in Sources */,
+				FDB4E82D6E1F43FFBFD53A7E /* FormationCalculator.swift in Sources */,
+				1B81323BE2C843D0947B8B6E /* MovementSystem.swift in Sources */,
+				D8CCEC5BEB2C44868A1BE50D /* PlayerTrailSystem.swift in Sources */,
+				C4FEA85AAAD8459384A82B2F /* SpawnSystem.swift in Sources */,
+				E3FD81EDB8784F04A8CD1203 /* UpdatableSystem.swift in Sources */,
+				78BCBA1B6A69436E9970A4EF /* Balance.swift in Sources */,
+				516A29BA417245C6A6B3BC4A /* DailyChallenge.swift in Sources */,
+				EF8BADB5EBF24A98A4D83B6B /* LevelData.swift in Sources */,
+				36A7333D2E7D4FED97E0EEC9 /* LevelLoader.swift in Sources */,
+				F2E9EABB49AB46B7BA034B1F /* LevelMission.swift in Sources */,
+				FCE3D99A9A61411BA0717302 /* PhysicsCategory.swift in Sources */,
+				430257CAEBBD4828973DF132 /* PlayerUpgrades.swift in Sources */,
+				B69CE0199AA24D5BB0D7A011 /* SKPhysicsBody.swift in Sources */,
+				9163CCA978C8430C9ED2E121 /* AudioService.swift in Sources */,
+				6D98937E369C44AB803F1174 /* HapticsService.swift in Sources */,
+				9F5F92BB883145F7BC592DC3 /* SaveManager.swift in Sources */,
+				FE42F3F87EA5493D9AD0B1C7 /* BossEntity.swift in Sources */,
+				A6006BCC83B24364A01F503C /* CoinEntity.swift in Sources */,
+				11F212DC839F4CDEADCA56B0 /* EnemyEntity.swift in Sources */,
+				F4054C28F8704E68AE72D88B /* EnemyProjectileEntity.swift in Sources */,
+				831B15B4692C45378FE5EF5E /* PlayerEntity.swift in Sources */,
+				04FFC335C23C49BCAF79E13C /* PowerUpEntity.swift in Sources */,
+				84B9F7B204524E06B2719BFD /* ProjectileEntity.swift in Sources */,
+				187CF6AB8ABC447D8711BBAC /* HealthComponent.swift in Sources */,
+				787C62881A164626B190A306 /* HitboxComponent.swift in Sources */,
+				E46E7079C6D34F8BA6C9D27F /* MovementComponent.swift in Sources */,
+				4DB0C99EA38444D1A7AF6E2D /* SpriteComponent.swift in Sources */,
+3AC91A59EE028D529924037A /* CampusVoteJuradoApp.swift in Sources */,
 				39FA6602960D4C0B8CBC2B5E /* RootView.swift in Sources */,
 				746D2799F344F09ACD810FC9 /* CoverImage.swift in Sources */,
 				704A504685C4587CC35CE1B2 /* ErrorBanner.swift in Sources */,
