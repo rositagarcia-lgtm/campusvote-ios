@@ -13,7 +13,7 @@ struct MyProjectsView: View {
     private var browsableFairs: [FairAssignment] {
         fairs.allFairs.filter { assignment in
             switch assignment.access.phase {
-            case .preview, .live, .ended: return true
+            case .preview, .live: return true
             default: return false
             }
         }

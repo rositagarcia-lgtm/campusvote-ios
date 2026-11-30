@@ -51,7 +51,7 @@ struct FilaDeFeria: View {
     }
 
     private var showsButton: Bool {
-        status != .scheduled
+        status == .open || status == .preview
     }
 
     var body: some View {
